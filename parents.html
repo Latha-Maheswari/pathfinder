@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>For Parents — PathFinder</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="parents.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">🧭 PathFinder</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="quiz.html">Find My Path</a></li>
+      <li><a href="streams.html">Streams</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="colleges.html">Colleges</a></li>
+      <li><a href="chat.html">AI Mentor</a></li>
+      <li><a href="parents.html" class="active">For Parents</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="parents-hero">
+    <div class="parents-hero-inner">
+      <span class="hero-badge">For Parents & Guardians</span>
+      <h1>Your child's future starts with the right guidance — not the most expensive college.</h1>
+      <p>This page explains everything you need to know about streams, government colleges, fees, and career options — in simple terms.</p>
+    </div>
+  </section>
+
+  <!-- WHY GRADUATION MATTERS -->
+  <section class="section-block">
+    <div class="section-inner">
+      <h2>Why Graduation Matters More Than Ever</h2>
+      <p class="section-sub">Many parents worry whether a degree is worth it. Here is the truth with real numbers.</p>
+      <div class="income-grid">
+        <div class="income-card">
+          <div class="income-icon">🏭</div>
+          <h3>After Class 10 Only</h3>
+          <div class="income-amount low">₹8,000–12,000/month</div>
+          <p>Factory work, daily wage, shop assistant. Limited growth. No government job eligibility.</p>
+        </div>
+        <div class="income-card">
+          <div class="income-icon">📜</div>
+          <h3>After Class 12 Only</h3>
+          <div class="income-amount medium">₹10,000–18,000/month</div>
+          <p>Some private jobs, data entry. Still limited. Most government jobs require graduation.</p>
+        </div>
+        <div class="income-card highlight-income">
+          <div class="income-icon">🎓</div>
+          <h3>After Graduation</h3>
+          <div class="income-amount high">₹25,000–60,000/month</div>
+          <p>Government jobs, bank jobs, IT jobs, teaching. Full eligibility for UPSC, TNPSC, banking exams.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MYTHS VS FACTS -->
+  <section class="myths-section">
+    <div class="section-inner">
+      <h2>Common Worries — And the Truth</h2>
+      <p class="section-sub">Many families have these doubts. Let us address them honestly.</p>
+      <div class="myths-grid">
+
+        <div class="myth-card">
+          <div class="myth-header">
+            <span class="myth-label">❌ Worry</span>
+            <p>"Government colleges have poor quality education."</p>
+          </div>
+          <div class="fact-header">
+            <span class="fact-label">✅ Truth</span>
+            <p>Government colleges are affiliated to the same universities as private colleges. The degree has equal value. Many top officers, doctors, and engineers studied in government colleges.</p>
+          </div>
+        </div>
+
+        <div class="myth-card">
+          <div class="myth-header">
+            <span class="myth-label">❌ Worry</span>
+            <p>"Private college gives better placement and jobs."</p>
+          </div>
+          <div class="fact-header">
+            <span class="fact-label">✅ Truth</span>
+            <p>For government jobs, bank jobs, and civil services — your degree matters, not the college name. A B.Com from a government college qualifies you for the same bank exam as a private college student.</p>
+          </div>
+        </div>
+
+        <div class="myth-card">
+          <div class="myth-header">
+            <span class="myth-label">❌ Worry</span>
+            <p>"Arts stream has no future or good jobs."</p>
+          </div>
+          <div class="fact-header">
+            <span class="fact-label">✅ Truth</span>
+            <p>Most IAS and IPS officers studied Arts. Lawyers, journalists, teachers, and government officers come from Arts stream. It has the highest number of government job opportunities.</p>
+          </div>
+        </div>
+
+        <div class="myth-card">
+          <div class="myth-header">
+            <span class="myth-label">❌ Worry</span>
+            <p>"We cannot afford college fees."</p>
+          </div>
+          <div class="fact-header">
+            <span class="fact-label">✅ Truth</span>
+            <p>Government college fees are ₹2,000–8,000 per year. SC/ST/MBC/OBC students get full fee waiver plus monthly stipend. Girl students study free in Tamil Nadu government colleges.</p>
+          </div>
+        </div>
+
+        <div class="myth-card">
+          <div class="myth-header">
+            <span class="myth-label">❌ Worry</span>
+            <p>"Better to learn a skill or trade after Class 10."</p>
+          </div>
+          <div class="fact-header">
+            <span class="fact-label">✅ Truth</span>
+            <p>Skills are good but graduation gives more options. Your child can learn skills AND complete graduation together. A graduate with skills earns far more than someone with only a skill certificate.</p>
+          </div>
+        </div>
+
+        <div class="myth-card">
+          <div class="myth-header">
+            <span class="myth-label">❌ Worry</span>
+            <p>"My child does not know what to study."</p>
+          </div>
+          <div class="fact-header">
+            <span class="fact-label">✅ Truth</span>
+            <p>That is completely normal and okay. PathFinder's quiz helps students discover their interests in 2 minutes. Our AI mentor can guide them step by step at any time.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- COST COMPARISON -->
+  <section class="cost-section">
+    <div class="section-inner">
+      <h2>Real Cost of 3 Years of Graduation</h2>
+      <p class="section-sub">See exactly how much you save with a government college.</p>
+      <div class="cost-cards">
+        <div class="cost-card govt-cost">
+          <h3>🏛️ Government College</h3>
+          <div class="cost-breakdown">
+            <div class="cost-row">
+              <span>Tuition Fees (3 yrs)</span>
+              <strong>₹6,000–24,000</strong>
+            </div>
+            <div class="cost-row">
+              <span>Books & Materials</span>
+              <strong>₹3,000–6,000</strong>
+            </div>
+            <div class="cost-row">
+              <span>Exam Fees</span>
+              <strong>₹1,500–3,000</strong>
+            </div>
+            <div class="cost-row total-row">
+              <span>Total 3 Years</span>
+              <strong>₹10,000–33,000</strong>
+            </div>
+          </div>
+          <div class="schol-note">SC/ST/MBC students: Near ₹0 after scholarship</div>
+        </div>
+
+        <div class="cost-card private-cost">
+          <h3>🏢 Private College</h3>
+          <div class="cost-breakdown">
+            <div class="cost-row">
+              <span>Tuition Fees (3 yrs)</span>
+              <strong>₹90,000–3,00,000</strong>
+            </div>
+            <div class="cost-row">
+              <span>Books & Materials</span>
+              <strong>₹6,000–15,000</strong>
+            </div>
+            <div class="cost-row">
+              <span>Other Charges</span>
+              <strong>₹10,000–30,000</strong>
+            </div>
+            <div class="cost-row total-row">
+              <span>Total 3 Years</span>
+              <strong>₹1,06,000–3,45,000</strong>
+            </div>
+          </div>
+          <div class="private-note">Often requires loans or financial stress</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT PARENTS CAN DO -->
+  <section class="section-block alt-bg">
+    <div class="section-inner">
+      <h2>How You Can Support Your Child</h2>
+      <p class="section-sub">Simple things that make a big difference.</p>
+      <div class="support-grid">
+        <div class="support-card">
+          <div class="support-num">1</div>
+          <h4>Ask About Interests</h4>
+          <p>Ask your child what subjects they enjoy, not just which gets the highest marks. Interest-based choice leads to better results.</p>
+        </div>
+        <div class="support-card">
+          <div class="support-num">2</div>
+          <h4>Visit the College Together</h4>
+          <p>Visit the nearest government college before making a decision. See the facilities, talk to students, ask about courses available.</p>
+        </div>
+        <div class="support-card">
+          <div class="support-num">3</div>
+          <h4>Apply for Scholarships Early</h4>
+          <p>Apply on tnscholarships.gov.in and scholarships.gov.in as soon as admission is confirmed. Deadlines are usually in August–September.</p>
+        </div>
+        <div class="support-card">
+          <div class="support-num">4</div>
+          <h4>Do Not Compare With Neighbours</h4>
+          <p>Every child is different. A stream that worked for someone else may not suit your child. Trust the quiz result and your child's interest.</p>
+        </div>
+        <div class="support-card">
+          <div class="support-num">5</div>
+          <h4>Encourage Consistency</h4>
+          <p>Attending college regularly and completing assignments matters more than which college your child attends. Attitude beats institution.</p>
+        </div>
+        <div class="support-card">
+          <div class="support-num">6</div>
+          <h4>Use PathFinder Together</h4>
+          <p>Sit with your child and explore PathFinder together. Take the quiz, explore careers, and read about colleges as a family decision.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHOLARSHIP QUICK GUIDE -->
+  <section class="section-block">
+    <div class="section-inner">
+      <h2>Scholarship Quick Guide for Parents</h2>
+      <p class="section-sub">Money should never stop your child from graduating.</p>
+      <div class="schol-table-wrapper">
+        <table class="schol-table">
+          <thead>
+            <tr>
+              <th>Scholarship</th>
+              <th>Who Can Apply</th>
+              <th>Amount</th>
+              <th>Where to Apply</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>TN Govt Post Matric</td>
+              <td>SC / ST students</td>
+              <td>Full fees + ₹1,200/month</td>
+              <td>tnscholarships.gov.in</td>
+            </tr>
+            <tr>
+              <td>TN BC/MBC Scholarship</td>
+              <td>BC / MBC / OBC students</td>
+              <td>Partial fees + stipend</td>
+              <td>tnscholarships.gov.in</td>
+            </tr>
+            <tr>
+              <td>NSP Central Scholarship</td>
+              <td>Minority / SC / ST</td>
+              <td>Up to ₹25,000/year</td>
+              <td>scholarships.gov.in</td>
+            </tr>
+            <tr>
+              <td>Free Education — Girls</td>
+              <td>All girl students</td>
+              <td>Full tuition fee waiver</td>
+              <td>Automatic at admission</td>
+            </tr>
+            <tr>
+              <td>First Graduate Scheme</td>
+              <td>First graduate in family</td>
+              <td>Special support</td>
+              <td>Ask college office</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="parents-cta">
+    <h2>Help your child find the right path today.</h2>
+    <p>It takes just 2 minutes. Free. No signup needed.</p>
+    <div class="cta-buttons">
+      <a href="quiz.html" class="btn-primary">Take the Quiz →</a>
+      <a href="chat.html" class="btn-secondary">Ask AI Mentor</a>
+      <a href="colleges.html" class="btn-secondary">Find Colleges</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>🧭 PathFinder — Free career guidance for every student in India</p>
+    <p>Built to help government college students make confident choices.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

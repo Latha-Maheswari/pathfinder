@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Find My Path — PathFinder</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="quiz.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">🧭 PathFinder</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="quiz.html">Find My Path</a></li>
+      <li><a href="streams.html">Streams</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="colleges.html">Colleges</a></li>
+      <li><a href="chat.html">AI Mentor</a></li>
+      <li><a href="parents.html">For Parents</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+  </nav>
+
+  <!-- QUIZ SECTION -->
+  <section class="quiz-wrapper">
+
+    <!-- INTRO SCREEN -->
+    <div class="quiz-screen active" id="screen-intro">
+      <div class="quiz-intro-card">
+        <div class="quiz-emoji">🎯</div>
+        <h1>Find Your Perfect Path</h1>
+        <p>Answer 8 simple scenario-based questions. No right or wrong answers — just be honest about what you enjoy!</p>
+        <div class="quiz-meta">
+           <span>⏱ <span id="timerDisplay">2:00</span></span>
+          <span>📋 8 questions</span>
+          <span>🎓 Class 10 & 12</span>
+        </div>
+        <button class="btn-primary" onclick="startQuiz()">Start Quiz →</button>
+      </div>
+    </div>
+
+    <!-- QUESTION SCREEN -->
+    <div class="quiz-screen" id="screen-question">
+       <div class="quiz-card">
+  <div class="quiz-top-row">
+    <div class="quiz-progress-text" id="progressText">Question 1 of 8</div>
+    <div class="quiz-timer" id="quizTimer">⏱ 2:00</div>
+  </div>
+  <div class="quiz-progress-bar">
+    <div class="quiz-progress-fill" id="progressFill"></div>
+  </div>
+  <div class="quiz-question" id="questionText"></div>
+  <div class="quiz-options" id="optionsContainer"></div>
+</div>
+    </div>
+
+    <!-- RESULT SCREEN -->
+    <div class="quiz-screen" id="screen-result">
+      <div class="result-card">
+        <div class="result-emoji" id="resultEmoji"></div>
+        <h2 id="resultTitle"></h2>
+        <p id="resultDesc"></p>
+
+        <div class="result-details">
+          <div class="result-section">
+            <h4>🎓 Recommended Streams</h4>
+            <div id="resultStreams"></div>
+          </div>
+          <div class="result-section">
+            <h4>💼 Career Options</h4>
+            <div id="resultCareers"></div>
+          </div>
+          <div class="result-section">
+            <h4>📚 Degree Courses</h4>
+            <div id="resultDegrees"></div>
+          </div>
+        </div>
+
+        <div class="result-actions">
+          <a href="streams.html" class="btn-primary">Explore Streams →</a>
+          <a href="chat.html" class="btn-secondary">Ask AI Mentor</a>
+          <button class="btn-outline" onclick="restartQuiz()">Retake Quiz</button>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <script src="main.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Mentor — PathFinder</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="chat.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">🧭 PathFinder</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="quiz.html">Find My Path</a></li>
+      <li><a href="streams.html">Streams</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="colleges.html">Colleges</a></li>
+      <li><a href="chat.html" class="active">AI Mentor</a></li>
+      <li><a href="parents.html">For Parents</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+  </nav>
+
+  <!-- CHAT PAGE -->
+  <div class="chat-page">
+
+    <!-- SIDEBAR -->
+    <div class="chat-sidebar">
+      <div class="sidebar-header">
+        <div class="mentor-avatar">🎓</div>
+        <div>
+          <h3>PathFinder Mentor</h3>
+          <span class="online-badge">● Online</span>
+        </div>
+      </div>
+
+      <p class="sidebar-desc">
+        Ask me anything about streams, courses, careers, government colleges, or scholarships. I'm here to help you make the right choice.
+      </p>
+
+      <div class="suggested-label">💡 Try asking:</div>
+      <div class="suggested-questions">
+        <button onclick="askSuggested('I finished Class 10. I like computers. What stream should I choose?')">
+          I like computers. What stream should I pick?
+        </button>
+        <button onclick="askSuggested('What is the difference between BCA and B.Tech?')">
+          Difference between BCA and B.Tech?
+        </button>
+        <button onclick="askSuggested('What government jobs can I get after BA?')">
+          Govt jobs after BA degree?
+        </button>
+        <button onclick="askSuggested('Is Arts stream good for future? People say it has no scope.')">
+          Is Arts stream good for future?
+        </button>
+        <button onclick="askSuggested('How to become an IAS officer? What degree do I need?')">
+          How to become IAS officer?
+        </button>
+        <button onclick="askSuggested('What scholarships are available for government college students in Tamil Nadu?')">
+          Scholarships for TN students?
+        </button>
+        <button onclick="askSuggested('My parents want me to take Science but I love drawing. What should I do?')">
+          Parents want Science, I love drawing
+        </button>
+        <button onclick="askSuggested('What is the salary of a software engineer after BCA from government college?')">
+          Salary after BCA?
+        </button>
+      </div>
+
+      <button class="clear-btn" onclick="clearChat()">🗑 Clear Chat</button>
+    </div>
+
+    <!-- CHAT AREA -->
+    <div class="chat-main">
+
+      <!-- MESSAGES -->
+      <div class="chat-messages" id="chatMessages">
+        <!-- Welcome message -->
+        <div class="message bot-message">
+          <div class="message-avatar">🎓</div>
+          <div class="message-bubble">
+            <p>Hi! I'm your PathFinder Mentor. 👋</p>
+            <p>I'm here to help you make confident decisions about your education and career after Class 10 or 12.</p>
+            <p>You can ask me anything — which stream to choose, what degree to take, career options, government colleges, scholarships, or anything else on your mind.</p>
+            <p><strong>What would you like to know today?</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TYPING INDICATOR -->
+      <div class="typing-indicator hidden" id="typingIndicator">
+        <div class="message-avatar">🎓</div>
+        <div class="typing-dots">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <!-- INPUT AREA -->
+      <div class="chat-input-area">
+        <div class="chat-input-box">
+          <textarea
+            id="chatInput"
+            placeholder="Ask anything about streams, careers, colleges..."
+            rows="1"
+            onkeydown="handleKey(event)"
+            oninput="autoResize(this)"
+          ></textarea>
+          <button class="send-btn" id="sendBtn" onclick="sendMessage()">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M22 2L11 13" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+        <p class="input-hint">Press Enter to send · Shift+Enter for new line</p>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+  <script src="chat.js"></script>
+</body>
+</html>

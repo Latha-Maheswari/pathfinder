@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>College Finder — PathFinder</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="colleges.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">🧭 PathFinder</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="quiz.html">Find My Path</a></li>
+      <li><a href="streams.html">Streams</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="colleges.html" class="active">Colleges</a></li>
+      <li><a href="chat.html">AI Mentor</a></li>
+      <li><a href="parents.html">For Parents</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header">
+    <h1>Government College Finder</h1>
+    <p>Find real government colleges near you — with courses, fees, and contact details. 100% free education guidance.</p>
+  </section>
+
+  <!-- WHY GOVT COLLEGE BANNER -->
+  <section class="why-govt">
+    <div class="why-inner">
+      <h2>Why Choose a Government College?</h2>
+      <div class="why-grid">
+        <div class="why-card">
+          <span>💰</span>
+          <h4>10x Cheaper</h4>
+          <p>Govt college fees: ₹3,000–20,000/yr vs Private: ₹50,000–2,00,000/yr</p>
+        </div>
+        <div class="why-card">
+          <span>🏛️</span>
+          <h4>Govt Recognised</h4>
+          <p>Degrees fully recognised for all govt jobs, UPSC, banking exams</p>
+        </div>
+        <div class="why-card">
+          <span>🎓</span>
+          <h4>Scholarships</h4>
+          <p>SC/ST/OBC/MBC students get full fee waiver + monthly stipend</p>
+        </div>
+        <div class="why-card">
+          <span>📚</span>
+          <h4>Same Syllabus</h4>
+          <p>Affiliated to same university as private colleges. Degree value is equal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEARCH & FILTER -->
+  <section class="college-filter-section">
+    <div class="college-filter-inner">
+      <div class="filter-row">
+        <div class="filter-group">
+          <label>Select District</label>
+          <select id="districtSelect" onchange="filterColleges()">
+            <option value="all">All Districts</option>
+            <option value="chennai">Chennai</option>
+            <option value="coimbatore">Coimbatore</option>
+            <option value="madurai">Madurai</option>
+            <option value="salem">Salem</option>
+            <option value="trichy">Trichy</option>
+            <option value="tirunelveli">Tirunelveli</option>
+            <option value="vellore">Vellore</option>
+            <option value="erode">Erode</option>
+            <option value="thanjavur">Thanjavur</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Select Course</label>
+          <select id="courseSelect" onchange="filterColleges()">
+            <option value="all">All Courses</option>
+            <option value="bca">BCA</option>
+            <option value="bsc">BSc</option>
+            <option value="bcom">B.Com</option>
+            <option value="bba">BBA</option>
+            <option value="ba">BA</option>
+            <option value="btech">B.Tech</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Stream</label>
+          <select id="streamSelect" onchange="filterColleges()">
+            <option value="all">All Streams</option>
+            <option value="science">Science</option>
+            <option value="commerce">Commerce</option>
+            <option value="arts">Arts</option>
+          </select>
+        </div>
+        <div class="filter-group search-group">
+          <label>Search College</label>
+          <input type="text" id="collegeSearch"
+            placeholder="Type college name..."
+            oninput="filterColleges()" />
+        </div>
+      </div>
+      <div class="result-count" id="resultCount">Showing all colleges</div>
+    </div>
+  </section>
+
+  <!-- COLLEGE LIST -->
+  <section class="colleges-section">
+    <div class="colleges-grid" id="collegesGrid"></div>
+    <div class="no-results hidden" id="noResults">
+      <p>😕 No colleges found for this filter. Try changing district or course.</p>
+    </div>
+  </section>
+
+  <!-- FEE COMPARISON -->
+  <section class="fee-comparison">
+    <div class="fee-inner">
+      <h2>Fee Comparison — Govt vs Private</h2>
+      <div class="fee-table-wrapper">
+        <table class="fee-table">
+          <thead>
+            <tr>
+              <th>Course</th>
+              <th>🏛️ Govt College</th>
+              <th>🏢 Private College</th>
+              <th>💰 You Save</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>BCA (3 years)</td>
+              <td class="green-text">₹15,000–45,000</td>
+              <td class="red-text">₹1,50,000–3,00,000</td>
+              <td class="save-text">₹1–2.5 Lakhs</td>
+            </tr>
+            <tr>
+              <td>B.Com (3 years)</td>
+              <td class="green-text">₹9,000–30,000</td>
+              <td class="red-text">₹90,000–2,00,000</td>
+              <td class="save-text">₹80K–1.7 Lakhs</td>
+            </tr>
+            <tr>
+              <td>BA (3 years)</td>
+              <td class="green-text">₹6,000–24,000</td>
+              <td class="red-text">₹75,000–1,50,000</td>
+              <td class="save-text">₹70K–1.3 Lakhs</td>
+            </tr>
+            <tr>
+              <td>BSc (3 years)</td>
+              <td class="green-text">₹9,000–30,000</td>
+              <td class="red-text">₹90,000–2,00,000</td>
+              <td class="save-text">₹80K–1.7 Lakhs</td>
+            </tr>
+            <tr>
+              <td>B.Tech (4 years)</td>
+              <td class="green-text">₹40,000–80,000</td>
+              <td class="red-text">₹4,00,000–8,00,000</td>
+              <td class="save-text">₹3.5–7 Lakhs</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fee-note">* SC/ST/MBC/OBC students may get full fee waiver under Tamil Nadu government scholarship schemes.</p>
+    </div>
+  </section>
+
+  <!-- SCHOLARSHIP INFO -->
+  <section class="scholarship-section">
+    <div class="scholarship-inner">
+      <h2>📋 Scholarships Available</h2>
+      <div class="scholarship-grid">
+        <div class="scholarship-card">
+          <h4>🎓 Tamil Nadu Govt Scholarship</h4>
+          <p>For SC/ST/MBC/OBC students. Covers full tuition fees + ₹1,200–2,400/month stipend.</p>
+          <span class="schol-tag">Apply: tnscholarships.gov.in</span>
+        </div>
+        <div class="scholarship-card">
+          <h4>🏅 NSP — National Scholarship Portal</h4>
+          <p>Central govt scholarship for minority, OBC, SC/ST students. Up to ₹25,000/year.</p>
+          <span class="schol-tag">Apply: scholarships.gov.in</span>
+        </div>
+        <div class="scholarship-card">
+          <h4>💡 First Generation Graduate</h4>
+          <p>Special support for students who are the first in their family to pursue graduation.</p>
+          <span class="schol-tag">Ask your college office</span>
+        </div>
+        <div class="scholarship-card">
+          <h4>👩 Girls Education Scheme</h4>
+          <p>Free education for girl students in government colleges across Tamil Nadu.</p>
+          <span class="schol-tag">Automatic — no application needed</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <h2>Not sure which course to pick for college?</h2>
+    <p>Take our quiz or ask the AI mentor — get guidance in 2 minutes.</p>
+    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+      <a href="quiz.html" class="btn-primary">Take the Quiz →</a>
+      <a href="chat.html" class="btn-secondary" style="color:white;border-color:white">Ask AI Mentor</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>🧭 PathFinder — Free career guidance for every student in India</p>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="colleges.js"></script>
+</body>
+</html>

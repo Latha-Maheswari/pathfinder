@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Streams & Courses — PathFinder</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="streams.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">🧭 PathFinder</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="quiz.html">Find My Path</a></li>
+      <li><a href="streams.html" class="active">Streams</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="colleges.html">Colleges</a></li>
+      <li><a href="chat.html">AI Mentor</a></li>
+      <li><a href="parents.html">For Parents</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header">
+    <h1>Stream & Course Explorer</h1>
+    <p>Understand every stream deeply — what you study, where it leads, and what degree to pick after Class 12.</p>
+  </section>
+
+  <!-- CLASS SELECTOR -->
+  <section class="class-selector-section">
+    <p class="selector-label">I have completed:</p>
+    <div class="class-tabs">
+      <button class="class-tab active" onclick="selectClass('10', this)">Class 10</button>
+      <button class="class-tab" onclick="selectClass('12', this)">Class 12</button>
+    </div>
+  </section>
+
+  <!-- CLASS 10 CONTENT -->
+  <section class="content-section" id="content-10">
+    <div class="section-intro">
+      <h2>After Class 10 — Choose Your Stream</h2>
+      <p>This is one of the most important decisions. Pick a stream based on your <strong>interest</strong>, not pressure.</p>
+    </div>
+
+    <!-- STREAM TABS -->
+    <div class="stream-tabs">
+      <button class="stream-tab active science-tab" onclick="selectStream('science', this)">🔬 Science</button>
+      <button class="stream-tab commerce-tab" onclick="selectStream('commerce', this)">📊 Commerce</button>
+      <button class="stream-tab arts-tab" onclick="selectStream('arts', this)">🎨 Arts</button>
+    </div>
+
+    <!-- STREAM DETAIL PANELS -->
+    <div class="stream-panel active" id="panel-science">
+      <div class="stream-detail-grid">
+        <div class="stream-info-card">
+          <h3>📚 Subjects You Study</h3>
+          <ul>
+            <li>Physics</li>
+            <li>Chemistry</li>
+            <li>Mathematics <span class="tag">PCM</span></li>
+            <li>Biology <span class="tag">PCB</span></li>
+            <li>Computer Science <span class="tag">optional</span></li>
+            <li>English</li>
+          </ul>
+        </div>
+        <div class="stream-info-card">
+          <h3>🎓 Degree Options After Class 12</h3>
+          <ul>
+            <li>B.Tech / BE (Engineering)</li>
+            <li>MBBS / BDS (Medicine)</li>
+            <li>BSc Physics / Chemistry / Maths</li>
+            <li>BCA (Computer Applications)</li>
+            <li>B.Pharm (Pharmacy)</li>
+            <li>BSc Agriculture / Nursing</li>
+          </ul>
+        </div>
+        <div class="stream-info-card">
+          <h3>💼 Career Paths</h3>
+          <ul>
+            <li>Software Engineer</li>
+            <li>Doctor / Surgeon</li>
+            <li>Data Scientist</li>
+            <li>Civil / Mechanical Engineer</li>
+            <li>Researcher / Scientist</li>
+            <li>Pilot / Astronaut</li>
+          </ul>
+        </div>
+        <div class="stream-info-card highlight-card">
+          <h3>📊 Quick Facts</h3>
+          <div class="fact-row"><span>Avg Starting Salary</span><strong>₹3–8 LPA</strong></div>
+          <div class="fact-row"><span>Govt Job Opportunities</span><strong>High</strong></div>
+          <div class="fact-row"><span>Higher Study Options</span><strong>Very High</strong></div>
+          <div class="fact-row"><span>Difficulty Level</span><strong>High</strong></div>
+          <div class="fact-row"><span>Best For</span><strong>Logical thinkers</strong></div>
+        </div>
+      </div>
+      <div class="whatif-box">
+        <span>🤔 What if I take Science but hate Maths?</span>
+        <p>Choose <strong>PCB (Biology group)</strong> — no Maths required. Opens paths to Medicine, Pharmacy, Nursing, Agriculture.</p>
+      </div>
+    </div>
+
+    <div class="stream-panel" id="panel-commerce">
+      <div class="stream-detail-grid">
+        <div class="stream-info-card">
+          <h3>📚 Subjects You Study</h3>
+          <ul>
+            <li>Accountancy</li>
+            <li>Business Studies</li>
+            <li>Economics</li>
+            <li>Mathematics <span class="tag">optional</span></li>
+            <li>Computer Science <span class="tag">optional</span></li>
+            <li>English</li>
+          </ul>
+        </div>
+        <div class="stream-info-card">
+          <h3>🎓 Degree Options After Class 12</h3>
+          <ul>
+            <li>B.Com (Bachelor of Commerce)</li>
+            <li>BBA (Business Administration)</li>
+            <li>CA Foundation (Chartered Accountant)</li>
+            <li>BA Economics</li>
+            <li>BBM (Business Management)</li>
+            <li>BMS (Management Studies)</li>
+          </ul>
+        </div>
+        <div class="stream-info-card">
+          <h3>💼 Career Paths</h3>
+          <ul>
+            <li>Chartered Accountant (CA)</li>
+            <li>Bank Manager / PO</li>
+            <li>Entrepreneur</li>
+            <li>Financial Analyst</li>
+            <li>HR Manager</li>
+            <li>Marketing Manager</li>
+          </ul>
+        </div>
+        <div class="stream-info-card highlight-card">
+          <h3>📊 Quick Facts</h3>
+          <div class="fact-row"><span>Avg Starting Salary</span><strong>₹2.5–6 LPA</strong></div>
+          <div class="fact-row"><span>Govt Job Opportunities</span><strong>Medium–High</strong></div>
+          <div class="fact-row"><span>Higher Study Options</span><strong>High</strong></div>
+          <div class="fact-row"><span>Difficulty Level</span><strong>Medium</strong></div>
+          <div class="fact-row"><span>Best For</span><strong>Business minded</strong></div>
+        </div>
+      </div>
+      <div class="whatif-box">
+        <span>🤔 What if I like business but not Maths?</span>
+        <p>Choose <strong>Commerce without Maths</strong> — still opens BBA, B.Com, CA Foundation, and most business careers.</p>
+      </div>
+    </div>
+
+    <div class="stream-panel" id="panel-arts">
+      <div class="stream-detail-grid">
+        <div class="stream-info-card">
+          <h3>📚 Subjects You Study</h3>
+          <ul>
+            <li>History</li>
+            <li>Political Science</li>
+            <li>Geography</li>
+            <li>Sociology / Psychology</li>
+            <li>English / Tamil / Hindi</li>
+            <li>Fine Arts <span class="tag">optional</span></li>
+          </ul>
+        </div>
+        <div class="stream-info-card">
+          <h3>🎓 Degree Options After Class 12</h3>
+          <ul>
+            <li>BA History / Political Science</li>
+            <li>BA English / Tamil Literature</li>
+            <li>BSW (Social Work)</li>
+            <li>BA Journalism & Mass Communication</li>
+            <li>BFA (Fine Arts)</li>
+            <li>LLB (Law — after graduation)</li>
+          </ul>
+        </div>
+        <div class="stream-info-card">
+          <h3>💼 Career Paths</h3>
+          <ul>
+            <li>IAS / IPS Officer</li>
+            <li>Lawyer / Judge</li>
+            <li>Journalist / Writer</li>
+            <li>Teacher / Professor</li>
+            <li>Graphic Designer</li>
+            <li>Social Worker / NGO</li>
+          </ul>
+        </div>
+        <div class="stream-info-card highlight-card">
+          <h3>📊 Quick Facts</h3>
+          <div class="fact-row"><span>Avg Starting Salary</span><strong>₹2–5 LPA</strong></div>
+          <div class="fact-row"><span>Govt Job Opportunities</span><strong>Very High</strong></div>
+          <div class="fact-row"><span>Higher Study Options</span><strong>Very High</strong></div>
+          <div class="fact-row"><span>Difficulty Level</span><strong>Low–Medium</strong></div>
+          <div class="fact-row"><span>Best For</span><strong>Creative & social minds</strong></div>
+        </div>
+      </div>
+      <div class="whatif-box">
+        <span>🤔 What if people say Arts has no future?</span>
+        <p><strong>That's a myth.</strong> Arts graduates become IAS officers, lawyers, journalists, designers, and professors. Government jobs are highest in Arts fields.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- CLASS 12 CONTENT -->
+  <section class="content-section hidden" id="content-12">
+    <div class="section-intro">
+      <h2>After Class 12 — Choose Your Degree</h2>
+      <p>Select your current stream to see the best degree options available in government colleges.</p>
+    </div>
+
+    <div class="stream-tabs">
+      <button class="stream-tab active science-tab" onclick="selectDegree('sci', this)">🔬 Science</button>
+      <button class="stream-tab commerce-tab" onclick="selectDegree('com', this)">📊 Commerce</button>
+      <button class="stream-tab arts-tab" onclick="selectDegree('art', this)">🎨 Arts</button>
+    </div>
+
+    <div class="degree-panel active" id="degree-sci">
+      <div class="degree-grid">
+        <div class="degree-card">
+          <div class="degree-icon">💻</div>
+          <h3>BCA</h3>
+          <p class="degree-full">Bachelor of Computer Applications</p>
+          <p class="degree-desc">Best for those who love computers and technology. Available in most govt colleges.</p>
+          <div class="degree-tags">
+            <span class="dtag">3 Years</span>
+            <span class="dtag">Govt College: ₹5,000–15,000/yr</span>
+          </div>
+          <div class="degree-jobs">Jobs: Software Developer, IT Support, Web Developer</div>
+        </div>
+        <div class="degree-card">
+          <div class="degree-icon">⚗️</div>
+          <h3>BSc Chemistry</h3>
+          <p class="degree-full">Bachelor of Science in Chemistry</p>
+          <p class="degree-desc">Opens doors to pharma, research, and teaching careers.</p>
+          <div class="degree-tags">
+            <span class="dtag">3 Years</span>
+            <span class="dtag">Govt College: ₹3,000–10,000/yr</span>
+          </div>
+          <div class="degree-jobs">Jobs: Lab Analyst, Pharma, Teacher, Research Scientist</div>
+        </div>
+        <div class="degree-card">
+          <div class="degree-icon">🧮</div>
+          <h3>BSc Mathematics</h3>
+          <p class="degree-full">Bachelor of Science in Mathematics</p>
+          <p class="degree-desc">Gateway to banking, data science, teaching and research.</p>
+          <div class="degree-tags">
+            <span class="dtag">3 Years</span>
+            <span class="dtag">Govt College: ₹3,000–10,000/yr</span>
+          </div>
+          <div class="degree-jobs">Jobs: Bank PO, Data Analyst, Teacher, Actuary</div>
+        </div>
+        <div class="degree-card">
+          <div class="degree-icon">🌿</div>
+          <h3>BSc Biology</h3>
+          <p class="degree-full">Bachelor of Science in Biology / Zoology / Botany</p>
+          <p class="degree-desc">Perfect for students who love life sciences and nature.</p>
+          <div class="degree-tags">
+            <span class="dtag">3 Years</span>
+            <span class="dtag">Govt College: ₹3,000–10,000/yr</span>
+          </div>
+          <div class="degree-jobs">Jobs: Lab Technician, Teacher, Forest Officer, Researcher</div>
+        </div>
+        <div class="degree-card">
+          <div class="degree-icon">💊</div>
+          <h3>B.Pharm</h3>
+          <p class="degree-full">Bachelor of Pharmacy</p>
+          <p class="degree-desc">High demand career in medicine and pharmaceutical industry.</p>
+          <div class="degree-tags">
+            <span class="dtag">4 Years</span>
+            <span class="dtag">Govt College: ₹10,000–30,000/yr</span>
+          </div>
+          <div class="degree-jobs">Jobs: Pharmacist, Drug Inspector, Pharma Sales</div>
+        </div>
+        <div class="degree-card">
+          <div class="degree-icon">🌾</div>
+          <h3>BSc Agriculture</h3>
+          <p class="degree-full">Bachelor of Science in Agriculture</p>
+          <p class="degree-desc">Great govt job opportunities in TNAU, agriculture dept, banks.</p>
+          <div class="degree-tags">
+            <span class="dtag">4 Years</span>
+            <span class="dtag">Govt College: ₹5,000–20,000/yr</span>
+          </div>
+          <div class="degree-jobs">Jobs: Agricultural Officer, Bank (NABARD), Researcher</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="degree-panel" id="degree-com">
+      <div class="degree-grid">
+        <div class="degree-card">
+          <div class="degree-icon">📒</div>
+          <h3>B.Com</h3>
+          <p class="degree-full">Bachelor of Commerce</p>
+          <p class="degree-desc">Most popular commerce degree. Foundation for CA, MBA, banking careers.</p>
+          <div class="degree-tags">
+            <span class="dtag">3 Years</span>
+            <span class="dtag">Govt College: ₹3,000–10,000/yr</span>
+          </div>
+          <div class="degree-jobs">Jobs: Accountant, Bank Clerk/PO, CA (after exam), Tax Consultant</div>
+        </div>
+        <div class="degree-card">
+          <div class="degree-icon">🏢</div>
+          <h3>BBA</h3>
+          <p class="degree-full">Bachelor of Business Administration</p>
+          <p class="degree-desc">Best for future managers and entrepreneurs.</p>
+          <div class="degree-tags">
+            <span class="dtag">3 Years</span>
+            <span class="dtag">Govt College: ₹5,000–15,000/yr</span>
+          </div>
+          <div class="degree-jobs">Jobs: Business Manager, HR, Marketing, Entrepreneur</div>
+        </div>
+        <div class="degree-card">
+          <div class="degree-icon">📈</div>
+          <h3>BA Economics</h3>
+          <p class="degree-full">Bachelor of Arts in Economics</p>
+          <p class="degree-desc">Powerful degree for banking, civil services, and policy careers.</p>
+          <div class="degree-tags">
+            <span class="dtag">3 Years</span>
+            <span class="dtag">Govt College: ₹3,000–8,000/yr</span>
+          </div>
+          <div class="degree-jobs">Jobs: Economist, Bank PO, IAS Officer, Financial Analyst</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="degree-panel" id="degree-art">
+      <div class="degree-grid">
+        <div class="degree-card">
+          <div class="degree-icon">📜</div>
+          <h3>BA History</h3>
+          <p class="degree-full">Bachelor of Arts in History</p>
+          <p class="degree-desc">Top choice for UPSC / TNPSC aspirants and teachers.</p>
+          <div class="degree-tags">
+            <span class="dtag">3 Years</span>
+            <span class="dtag">Govt College: ₹2,000–8,000/yr</span>
+          </div>
+          <div class="degree-jobs">Jobs: IAS/IPS Officer, Teacher, Archaeologist, Museum Curator</div>
+        </div>
+        <div class="degree-card">
+          <div class="degree-icon">✍️</div>
+          <h3>BA English</h3>
+          <p class="degree-full">Bachelor of Arts in English Literature</p>
+          <p class="degree-desc">Opens careers in writing, teaching, media, and content creation.</p>
+          <div class="degree-tags">
+            <span class="dtag">3 Years</span>
+            <span class="dtag">Govt College: ₹2,000–8,000/yr</span>
+          </div>
+          <div class="degree-jobs">Jobs: Content Writer, Teacher, Journalist, Editor</div>
+        </div>
+        <div class="degree-card">
+          <div class="degree-icon">📰</div>
+          <h3>BA Journalism</h3>
+          <p class="degree-full">Bachelor of Arts in Journalism & Mass Communication</p>
+          <p class="degree-desc">For students who love news, media, and storytelling.</p>
+          <div class="degree-tags">
+            <span class="dtag">3 Years</span>
+            <span class="dtag">Govt College: ₹3,000–10,000/yr</span>
+          </div>
+          <div class="degree-jobs">Jobs: Reporter, News Anchor, PR Executive, Content Creator</div>
+        </div>
+        <div class="degree-card">
+          <div class="degree-icon">⚖️</div>
+          <h3>BA + LLB</h3>
+          <p class="degree-full">Integrated Law Degree</p>
+          <p class="degree-desc">5-year integrated program to become a lawyer directly.</p>
+          <div class="degree-tags">
+            <span class="dtag">5 Years</span>
+            <span class="dtag">Govt College: ₹5,000–20,000/yr</span>
+          </div>
+          <div class="degree-jobs">Jobs: Lawyer, Judge, Legal Advisor, Civil Services</div>
+        </div>
+        <div class="degree-card">
+          <div class="degree-icon">🤝</div>
+          <h3>BSW</h3>
+          <p class="degree-full">Bachelor of Social Work</p>
+          <p class="degree-desc">For students who want to work for community and social change.</p>
+          <div class="degree-tags">
+            <span class="dtag">3 Years</span>
+            <span class="dtag">Govt College: ₹2,000–8,000/yr</span>
+          </div>
+          <div class="degree-jobs">Jobs: Social Worker, NGO, Govt Welfare Officer, Counselor</div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- COMPARISON TABLE -->
+  <section class="comparison-section">
+    <h2>Stream Comparison at a Glance</h2>
+    <div class="table-wrapper">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>🔬 Science</th>
+            <th>📊 Commerce</th>
+            <th>🎨 Arts</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Difficulty</td>
+            <td>High</td>
+            <td>Medium</td>
+            <td>Low–Medium</td>
+          </tr>
+          <tr>
+            <td>Govt Job Scope</td>
+            <td>High</td>
+            <td>Medium</td>
+            <td>Very High</td>
+          </tr>
+          <tr>
+            <td>Private Job Scope</td>
+            <td>Very High</td>
+            <td>High</td>
+            <td>Medium</td>
+          </tr>
+          <tr>
+            <td>Starting Salary</td>
+            <td>₹3–8 LPA</td>
+            <td>₹2.5–6 LPA</td>
+            <td>₹2–5 LPA</td>
+          </tr>
+          <tr>
+            <td>Higher Study Options</td>
+            <td>Very High</td>
+            <td>High</td>
+            <td>Very High</td>
+          </tr>
+          <tr>
+            <td>Flexibility to Switch</td>
+            <td>Medium</td>
+            <td>High</td>
+            <td>Very High</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <h2>Still not sure which stream to pick?</h2>
+    <p>Take our 2-minute quiz and let PathFinder guide you.</p>
+    <a href="quiz.html" class="btn-primary">Take the Quiz →</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>🧭 PathFinder — Free career guidance for every student in India</p>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="streams.js"></script>
+</body>
+</html>
